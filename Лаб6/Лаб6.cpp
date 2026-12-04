@@ -8,12 +8,12 @@ int main() {
     cin.getline(s, 1000);
     int i = 0; 
     int k = 0;
-    while (s[i] != '\0') {
+    while (s[i]) {
         if ((s[i] >= 'a' && s[i] <= 'z') || (s[i] >= 'A' && s[i] <= 'Z')) {
             char a = s[i];
             char b = s[i];
             int l = 0;
-            while (s[i] != '\0' && ((s[i] >= 'a' && s[i] <= 'z') || (s[i] >= 'A' && s[i] <= 'Z'))) {
+            while (s[i] && ((s[i] >= 'a' && s[i] <= 'z') || (s[i] >= 'A' && s[i] <= 'Z'))) {
                 b = s[i];
                 i++;
                 l++;
