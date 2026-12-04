@@ -6,7 +6,8 @@ int main() {
     char s[1000];
     cout << "Введите текст: ";
     cin.getline(s, 1000);
-    int i = 0; int k = 0;
+    int i = 0; 
+    int k = 0;
     while (s[i] != '\0') {
         if ((s[i] >= 'a' && s[i] <= 'z') || (s[i] >= 'A' && s[i] <= 'Z')) {
             char a = s[i];
@@ -23,6 +24,6 @@ int main() {
         else 
             i++;
     }
-    cout << "Переделанный текст: " << k << '\n';
+    cout << "Число групп букв: " << k << '\n';
     return 0;
 }
