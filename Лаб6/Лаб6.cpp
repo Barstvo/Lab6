@@ -4,7 +4,7 @@ using namespace std;
 int main() {
     setlocale(LC_ALL, "Russian");
     char s[1000];
-    cout << "Введите текст: ";
+    cout << " Введите текст: ";
     cin.getline(s, 1000);
     int i = 0; 
     int k = 0;
@@ -24,6 +24,6 @@ int main() {
         else 
             i++;
     }
-    cout << "Число групп букв: " << k << '\n';
+    cout << " Число групп букв: " << k << '\n';
     return 0;
 }
