@@ -23,6 +23,6 @@ int main() {
         else 
             i++;
     }
-    cout << k << '\n';
+    cout << "Переделанный текст: " << k << '\n';
     return 0;
 }
